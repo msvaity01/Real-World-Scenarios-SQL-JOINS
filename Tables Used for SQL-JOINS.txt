@@ -1,0 +1,15 @@
+/* tables used from database - AdventureWorks2022 */
+
+select * from Sales.Customer
+select * from Sales.SalesOrderHeader
+select * from Sales.SalesOrderDetail
+
+select * from Production.Product
+select * from Production.ProductCategory
+select * from Production.ProductSubcategory
+
+select * from Person.Person
+
+select * from HumanResources.Employee
+select * from HumanResources.Department
+select * from HumanResources.EmployeeDepartmentHistory
